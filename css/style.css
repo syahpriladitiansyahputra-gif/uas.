@@ -1,0 +1,160 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+
+body {
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+.header {
+    background-color: #003399;
+    color: white;
+    padding: 1.5rem 0;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 2rem;
+    margin-bottom: 0.3rem;
+}
+
+
+.navbar {
+    background-color: #f0f0f0;
+    border-bottom: 1px solid #ccc;
+    padding: 0.7rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+}
+
+.nav-menu a:hover {
+    color: #003399;
+    text-decoration: underline;
+}
+
+
+.section {
+    margin: 2rem 0;
+    padding: 1rem;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.section h2 {
+    color: #003399;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #e6f0ff;
+    padding-bottom: 0.3rem;
+}
+
+
+.grid-harga {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+
+.kartu-harga {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 1rem;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.kartu-harga:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 3px 8px rgba(0,51,153,0.15);
+}
+
+.kartu-harga.paket {
+    background-color: #e6f0ff;
+    border-color: #003399;
+}
+
+.harga {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #003399;
+    margin: 0.5rem 0;
+}
+
+
+.grid-galeri {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.kartu-galeri {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+    text-align: center;
+    background: #fff;
+}
+
+.kartu-galeri img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.kartu-galeri p {
+    padding: 0.5rem;
+    font-size: 0.9rem;
+}
+
+
+.kontak-info {
+    line-height: 2;
+    font-size: 1rem;
+}
+
+
+.footer {
+    background-color: #003399;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+}
+
+
+@media (max-width: 600px) {
+    .nav-menu {
+        justify-content: center;
+        gap: 1rem;
+    }
+}
